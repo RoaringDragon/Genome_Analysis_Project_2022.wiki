@@ -1,1 +1,1 @@
-Welcome to the GenomeAnalysis wiki!
+Welcome to the Genome Analysis Project 2022 wiki!
