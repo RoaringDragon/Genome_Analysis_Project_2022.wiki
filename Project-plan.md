@@ -1,5 +1,4 @@
-Aim of project? What question(s) do you want to answer with your research?
-The project aim is to make and annotate a genome assembly for the _Leptospirillum ferriphilum_ bacteria. The bacteria is a gram negative acidophile that can derive energy from oxidizing iron (Fe<sup>+2</sup>). Then transcript data from a study where the bacteria was grown in medium and grown in environment simulating the conditions of bioleaching. The bacteria is used during biomining, and knowing the mechanisms involved in the process may therefore be useful.
+The project aim is to make and annotate a genome assembly for the _Leptospirillum ferriphilum_ bacteria, as well as investigating transcript data of the genes. The bacteria is a gram negative acidophile that can derive energy from oxidizing iron (Fe<sup>+2</sup>). The bacteria is used in biomining for extracting copper from calcopyrite (CuFeS<sub>2</sub>). Data is taken from a study that 
 
 What type of analyses will you perform in order to answer these questions? And in
 which order? Which softwares will you use? Are there any time bottlenecks? If so,
