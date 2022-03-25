@@ -1,4 +1,4 @@
-The project aim is to make and annotate a genome assembly for the _Leptospirillum ferriphilum_ bacteria, as well as investigating transcript data of the genes. The bacteria is a gram negative acidophile that can derive energy from oxidizing iron (Fe<sup>+2</sup>). The bacteria is used in biomining for extracting copper from calcopyrite (CuFeS<sub>2</sub>). Data is taken from a study that 
+The project aim is to make and annotate a genome assembly for the _Leptospirillum ferriphilum_ bacteria, as well as investigating transcript data of the genes. The bacteria is a gram negative acidophile that can derive energy from oxidizing iron (Fe<sup>+2</sup>). The bacteria is used in biomining for extracting copper from calcopyrite (CuFeS<sub>2</sub>). Data is taken from a study that generated also a genome assembly, as well as compared transcript from a culture grown in a medium to one grown under bioleaching conditions, simulating biomining.
 
 What type of analyses will you perform in order to answer these questions? And in
 which order? Which softwares will you use? Are there any time bottlenecks? If so,
