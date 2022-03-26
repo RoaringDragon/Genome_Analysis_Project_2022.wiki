@@ -6,7 +6,7 @@ The quality of the alignment will be assessed using Quast and MUMmerplot. Prokka
 The first step is to do the trimming, however this is not expected to be to much of a bottleneck. The genome assembly obviously will have to be done before the quality assessment and the transcript is mapped. Therefore this step will have to be done before 19/4. By the end of week 17 the synteny study needs to be finished. Finally the aim is for the RNA transcript mapping, as well as the transcript study, done by 11/5
 
 Scripts will be stored in a directory called Code.
-While as much of the raw data as possible shall be stored centrally by the course administration processed data should be stored in a directory Data. The metadata will be stored in its own subdirectory as Excel files, likewise directories for DNA and RNA transcript had their own directories.
+As much of the raw data as possible shall be stored centrally by the course administration and only referred to through soft links. Processed data however must be stored in my own folders and therefore are stored in a directory Data. The metadata will be stored in its own subdirectory as Excel files, likewise directories for DNA and RNA transcript had their own directories.
 
 Reference:
 Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology 84: e02091-17.
