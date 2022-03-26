@@ -5,11 +5,6 @@ The quality of the alignment will be assessed using Quast and MUMmerplot. Prokka
 
 The first step is to do the trimming, however this is not expected to be to much of a bottleneck. The genome assembly obviously will have to be done before the quality assessment and the transcript is mapped. Therefore this step will have to be done before 19/4. By the end of week 17 the synteny study needs to be finished. Finally the aim is for the RNA transcript mapping, as well as the transcript study, done by 11/5
 
-
-What types of data will you be handling? How much space do you need in order to
-store the data? (You might not know that in advance, but pay attention to this as you
-work and manage your available space!)
-
 How will you organize your data? (see “Project Organization”)
 
 Reference:
