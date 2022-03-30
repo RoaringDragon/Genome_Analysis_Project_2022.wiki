@@ -1,5 +1,7 @@
 Welcome to the Genome Analysis Project 2022 wiki!
-Data is taken from a study by Christel et al. (2018). The data consists of Pac Bio SMRT DNA sequencing reads and 
+This is a genome analysis project for the course Genome Analysis 1MB462 67615 VT2022 (Uppsala University). The project investigates _Leptospirillum ferriphilum_, following the work of a study by Christel et al. (2018). The data is taken from the study and consists of long reads made by PacBio singlemolecule real-time (SMRT) long-read sequencing, as well as transcript short reads made with Illumina TruSeq Stranded total RNA kit.
 
+The firs step is to do a genome assembly. This is in the project done using canu ran on the Uppmax computercomplex snowy.
 
-Reference: Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology 84: e02091-17.
+Reference: 
+Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology 84: e02091-17.
