@@ -1,5 +1,5 @@
 Welcome to the Genome Analysis Project 2022 wiki!
-This is a genome analysis project for the course Genome Analysis 1MB462 67615 VT2022 (Uppsala University). The project investigates _Leptospirillum ferriphilum_, following the work of a study by Christel et al. (2018). The data is taken from the study and consists of long reads made by PacBio singlemolecule real-time (SMRT) long-read sequencing, as well as transcript short reads made with Illumina TruSeq Stranded total RNA kit.
+This is a genome analysis project for the course Genome Analysis 1MB462 67615 VT2022 (Uppsala University). The project investigates _Leptospirillum ferriphilum_, following the work of a study by Christel et al. (2018). The data is taken from the study and consists of long reads made by PacBio singlemolecule real-time (SMRT) long-read sequencing, as well as transcript short reads made with Illumina TruSeq Stranded total RNA kit with Paired-end reads.
 
 The firs step is to do a genome assembly. This is in the project done using canu ran on the Uppmax computercomplex snowy.
 
