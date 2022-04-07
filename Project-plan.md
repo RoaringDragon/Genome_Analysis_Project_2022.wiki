@@ -10,7 +10,7 @@ The short RNA reads will be preprocessed using Trimmomatic. Then the trimmed rea
 ## Timeplan and bottlenecks
 The first step is to do the genome assembly. It is needed for nearly all the following steps and will have to be done before 19/4. Quality assesment and annotation are not expected to take to much time and are therefore expected to be done as well by the same date. By 27/4 the synteny study needs to be finished. The RNA short reads trimming can be done at any time, as it doesn't require the assembly, but it needs to be done before the transcript mapping, therefore its also expected to be finished by 27/4. The rest of the transcript study requires the DNA assembly to be doneFinally the aim is for RNA mapping and the transcript study to done before 11/5.
 
-##Data management
+## Data management
  As much of the raw data as possible shall be stored centrally by the course administration and only referred to through soft links. The rest of the data necessary for the study should be stored in a directory called "data". The metadata (stored as excel files), the raw data (stored as soft links) and the trimmed data will be stored in their own subdirectories. Scripts will be stored in a directory called "code". The directory "analysis" should contain sub folders for each step of the process for storage of output files. All the directories should have README.md files that explain the content of the folder. 
 
 Reference:
