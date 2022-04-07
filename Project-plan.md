@@ -12,6 +12,3 @@ The first step is to do the genome assembly. It is needed for nearly all the fol
 
 ## Data management
  As much of the raw data as possible shall be stored centrally by the course administration and only referred to through soft links. The rest of the data necessary for the study should be stored in a directory called "data". The metadata (stored as excel files), the raw data (stored as soft links) and the trimmed data will be stored in their own subdirectories. Scripts will be stored in a directory called "code". The directory "analysis" should contain sub folders for each step of the process for storage of output files. All the directories should have README.md files that explain the content of the folder. 
-
-Reference:
-Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology 84: e02091-17.
