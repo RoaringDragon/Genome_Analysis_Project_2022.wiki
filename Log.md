@@ -6,3 +6,6 @@
  Made a version of the canu script with maxThreads=4 and it seems to work (still running on 2 cores). 
  The result generated where then evaluated using Quast.
  Made a script that uses Prokka to annotate the genome. 
+
+2022-04-08
+ Attempted to make a script for running trimmomatic.
