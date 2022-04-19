@@ -8,4 +8,8 @@
  Made a script that uses Prokka to annotate the genome. 
 
 2022-04-08
- Attempted to make a script for running trimmomatic.
+ Made a script for running trimmomatic. Started making script for running FastQC.
+
+2022-04-19
+ Finished script running FastQC. Made script for running blastn.
+ Started working on a script for running bwa.
