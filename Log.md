@@ -15,6 +15,5 @@
  Started working on a script for running bwa.
 
 2022-04-21
- Redid some trimmings that didn't finish correctly
- Compressed big files
+ Redid the trimming, this time compressing the files
  
