@@ -13,3 +13,8 @@
 2022-04-19
  Finished script running FastQC. Made script for running blastn.
  Started working on a script for running bwa.
+
+2022-04-21
+ Redid some trimmings that didn't finish correctly
+ Compressed big files
+ 
