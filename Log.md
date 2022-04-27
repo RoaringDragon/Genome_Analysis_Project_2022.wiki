@@ -16,4 +16,8 @@
 
 2022-04-21
  Redid the trimming, this time compressing the files
- 
+ Started working on running htseq
+
+2022-4-27
+ Made a gff file without the fasta seqion for use in htseq
+ Finished the htseq code
