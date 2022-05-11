@@ -18,6 +18,14 @@
  Redid the trimming, this time compressing the files
  Started working on running htseq
 
-2022-4-27
+2022-04-27
  Made a gff file without the fasta seqion for use in htseq
  Finished the htseq code
+
+2022-04-28
+ Ran the htseq script.
+ Started working on the deseq script
+
+2022-05-02
+ The output for htseq script is wrong so changed the code and reran this step.
+ Worked on the code for deseq, but didn't finish it was hard testing before htseq finished.
