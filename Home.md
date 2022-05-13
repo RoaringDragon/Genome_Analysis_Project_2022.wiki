@@ -30,3 +30,5 @@ The article found fewer genes, finding 2541. This may mean that some found by pr
 The big blue hourglass shape may represent the main contig of the assembly, that seemingly is aligned completly inverted to the refrence. The red lines point betwean sequences that are the same (in the same direction). The syntheses between the assembly and the reference reveals that they are mostly the same (only inverted compaired to each other).
 
 ### RNA preprocessing
+![download](https://user-images.githubusercontent.com/98014574/168309778-2285def2-2bc0-465b-9536-317adff52aaf.png)
+
