@@ -31,11 +31,12 @@ The big blue hourglass shape may represent the main contig of the assembly, that
 
 ### RNA preprocessing
 ![download](https://user-images.githubusercontent.com/98014574/168309778-2285def2-2bc0-465b-9536-317adff52aaf.png)
-> Figure 2: Per base sequence quality unprocesed forward reads
+> Figure 2: Per base sequence quality unprocesed forward reads sample 29 (continous culture)
 ![download](https://user-images.githubusercontent.com/98014574/168309907-f8f98979-c9c5-48de-bc08-49d45b0bac9c.png)
-> Figure 3: Per base sequence quality (paired) trimmed forward reads
+> Figure 3: Per base sequence quality (paired) trimmed forward reads 29 (continous culture)
 ![download](https://user-images.githubusercontent.com/98014574/168309951-30b8ecd2-f11b-4988-8d66-2e979227e7e0.png)
-> Figure 4: Per base sequence quality unprocessed reverse reads
+> Figure 4: Per base sequence quality unprocessed reverse reads 29 (continous culture)
 ![download](https://user-images.githubusercontent.com/98014574/168309979-8df4fb9e-6173-4da2-8081-c38800ce0ece.png)
-> Figure 5: Per base sequence quality (paired) trimmed reverse reads
+> Figure 5: Per base sequence quality (paired) trimmed reverse reads 29 (continous culture)
 
+The trimmed reads have a clear quality increase, especialy in the right most
