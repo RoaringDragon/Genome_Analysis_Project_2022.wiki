@@ -1,5 +1,6 @@
 Reference: 
 - Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology 84: e02091-17.
+-Abbott J, Aanensen D, Bentley S. Artemis Comparison Tool (ACT). WWW document: http://sanger-pathogens.github.io/Artemis/ACT/. Accessed 11 May 2022.
 - Anders S. Counting reads in features with htseq-count — HTSeq 0.9.1 documentation. WWW document: https://htseq.readthedocs.io/en/release_0.9.1/count.html#count. Accessed 21 April 2022.
 - Babraham Bioinformatics. Babraham Bioinformatics - FastQC A Quality Control tool for High Throughput Sequence Data. WWW document: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/. Accessed 8 April 2022.
 - Burrows-Wheeler Aligner. bwa.1. WWW document: http://bio-bwa.sourceforge.net/bwa.shtml. Accessed 19 April 2022.
