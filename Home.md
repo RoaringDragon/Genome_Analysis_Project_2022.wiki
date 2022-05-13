@@ -4,7 +4,7 @@ This is a genome analysis project for the course Genome Analysis 1MB462 67615 VT
 ## Method
 First the long DNA reads where assembled into a genome assembly using canu (Phillippy et al. 2020, Phillippy et al.) with genome size 2.4m, on the Uppmax computer complex snowy. The assembly is then evaluated using Quast (Gurevich et al. 2013, QUAST), with a reference supplied with the data. The assembly is then annotated by Prokka (Seemann 2022) with options --prefix annotation --addgenes --kingdom Bacteria --species Leptospirillum_ferriphilum and --strain DSM_14647T. Homology where studied using blastn (NCBI 2008) alignment against the reference (out format 6). Artemis Comparison Tool (Abbott et al. 2007) where then used to visualize the syntheses of the two sequences.
 
-The short RNA reads where trimmed using trimmomatic (usadellab.org) with phred33 and TruSeq3-PE.fa (Flutre 2022) as adapter. First using ILLUMINACLIP, cutting adapters, and then SLIDINGWINDOW, reading from 5´ cutting when detecting low quality. The quality of the fastq files, both before and after trimming, where analysed using FastQC (Babraham Bioinformatics). Bwa-MEM (Li 2022, Burrows-Wheeler Aligner) where used to map the RNA reads to the genome assembly and the result was piped into samtools (Li et al. 2022) for sorting and compression to the BAM format to save space. Samtools are then used to index the BAM files by gene name. Then the mapped reads are then counted by HTseq (Zanini et al. 2022, Anders) using the a gff file, ordered by position and indexed by gene name and --stranded no. In an Rscript DESEQ2 (Love et al. 2014) where then used for differential expression study using the countfiles from HTseq. Both result and summary was stored in files. In addition MA plot where made of the differential expresion as well as of expression with LFC shrinkage (Norm and apeglm (Zhu et al. 2019)). Finaly plotPCA where use to do principal component analysis on the expression and plot the principal components.
+The short paired end RNA reads where trimmed using trimmomatic (usadellab.org) with phred33 and TruSeq3-PE.fa (Flutre 2022) as adapter. First using ILLUMINACLIP, cutting adapters, and then SLIDINGWINDOW, reading from 5´ cutting when detecting low quality. The quality of the fastq files, both before and after trimming, where analysed using FastQC (Babraham Bioinformatics). Bwa-MEM (Li 2022, Burrows-Wheeler Aligner) where used to map the RNA reads to the genome assembly and the result was piped into samtools (Li et al. 2022) for sorting and compression to the BAM format to save space. Samtools are then used to index the BAM files by gene name. Then the mapped reads are then counted by HTseq (Zanini et al. 2022, Anders) using the a gff file, ordered by position and indexed by gene name and --stranded no. In an Rscript DESEQ2 (Love et al. 2014) where then used for differential expression study using the countfiles from HTseq. Both result and summary was stored in files. In addition MA plot where made of the differential expresion as well as of expression with LFC shrinkage (Norm and apeglm (Zhu et al. 2019)). Finaly plotPCA where use to do principal component analysis on the expression and plot the principal components.
 
 ## Results
 
@@ -31,4 +31,11 @@ The big blue hourglass shape may represent the main contig of the assembly, that
 
 ### RNA preprocessing
 ![download](https://user-images.githubusercontent.com/98014574/168309778-2285def2-2bc0-465b-9536-317adff52aaf.png)
+> Figure 2: Per base sequence quality unprocesed forward reads
+![download](https://user-images.githubusercontent.com/98014574/168309907-f8f98979-c9c5-48de-bc08-49d45b0bac9c.png)
+> Figure 3: Per base sequence quality (paired) trimmed forward reads
+![download](https://user-images.githubusercontent.com/98014574/168309951-30b8ecd2-f11b-4988-8d66-2e979227e7e0.png)
+> Figure 4: Per base sequence quality unprocessed reverse reads
+![download](https://user-images.githubusercontent.com/98014574/168309979-8df4fb9e-6173-4da2-8081-c38800ce0ece.png)
+> Figure 5: Per base sequence quality (paired) trimmed reverse reads
 
