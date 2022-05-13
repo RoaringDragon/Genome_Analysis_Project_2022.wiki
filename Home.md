@@ -4,7 +4,7 @@ This is a genome analysis project for the course Genome Analysis 1MB462 67615 VT
 ## Method
 First the long DNA reads where assembled into a genome assembly using canu (Phillippy et al. 2020, Phillippy et al.) with genome size 2.4m, on the Uppmax computer complex snowy. The assembly is then evaluated using Quast (Gurevich et al. 2013, QUAST), with a reference supplied with the data. The assembly is then annotated by Prokka (Seemann 2022) with options --prefix annotation --addgenes --kingdom Bacteria --species Leptospirillum_ferriphilum and --strain DSM_14647T. Homology where studied using blastn (NCBI 2008) alignment against the reference (out format 6). Artemis Comparison Tool (Abbott et al. 2007) where then used to visualize the syntheses of the two sequences.
 
-The short RNA reads where trimmed using trimmomatic (usadellab.org) with phred33 and TruSeq3-PE.fa (Flutre 2022) as adapter. The quality of the fastq files, both before and after trimming, where analysed using FastQC (Babraham Bioinformatics). Bwa-MEM (Li 2022, Burrows-Wheeler Aligner) where used to map the RNA reads to the genome assembly and the result was piped into samtools (Li et al. 2022) for sorting and compression to the BAM format to save space. Samtools are then used to index the BAM files by gene name. Then the mapped reads are then counted by HTseq (Zanini et al. 2022, Anders) using the a gff file, ordered by position and indexed by gene name and --stranded no. In an Rscript DESEQ2 (Love et al. 2014) where then used for differential expression study using the countfiles from HTseq. Both result and summary was stored in files. In addition MA plot where made of the differential expresion as well as of expression with LFC shrinkage (Norm and apeglm (Zhu et al. 2019)). Finaly plotPCA where use to do principal component analysis on the expression and plot the principal components.
+The short RNA reads where trimmed using trimmomatic (usadellab.org) with phred33 and TruSeq3-PE.fa (Flutre 2022) as adapter. First using ILLUMINACLIP, cutting adapters, and then SLIDINGWINDOW, reading from 5´ cutting when detecting low quality. The quality of the fastq files, both before and after trimming, where analysed using FastQC (Babraham Bioinformatics). Bwa-MEM (Li 2022, Burrows-Wheeler Aligner) where used to map the RNA reads to the genome assembly and the result was piped into samtools (Li et al. 2022) for sorting and compression to the BAM format to save space. Samtools are then used to index the BAM files by gene name. Then the mapped reads are then counted by HTseq (Zanini et al. 2022, Anders) using the a gff file, ordered by position and indexed by gene name and --stranded no. In an Rscript DESEQ2 (Love et al. 2014) where then used for differential expression study using the countfiles from HTseq. Both result and summary was stored in files. In addition MA plot where made of the differential expresion as well as of expression with LFC shrinkage (Norm and apeglm (Zhu et al. 2019)). Finaly plotPCA where use to do principal component analysis on the expression and plot the principal components.
 
 ## Results
 
@@ -23,10 +23,10 @@ Prokka found:
 </ul>
 The article found fewer genes, finding 2541. This may mean that some found by prokka are false positives, but some may be real genes not found by the article authors. The number of CRISPR repeats and RNA genes is the same as the article. Many of the CDSs found are hypothetical proteins.
 
-### RNA preprocessing
-
 ### Synteny
 ![ACTsynteny](https://user-images.githubusercontent.com/98014574/168298650-68e80e54-d4c7-482b-a787-f02a2f2bc2bd.PNG)
 > Figure 1: Synteny comparison assembly (above) to reference (belove), generated using Artemis Comparison Tool. Inversions in blue and colinearity in red.
 
 The big blue hourglass shape may represent the main contig of the assembly, that seemingly is aligned completly inverted to the refrence. The red lines point betwean sequences that are the same (in the same direction). The syntheses between the assembly and the reference reveals that they are mostly the same (only inverted compaired to each other).
+
+### RNA preprocessing
