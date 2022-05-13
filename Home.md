@@ -23,6 +23,8 @@ Prokka found:
 </ul>
 The article found fewer genes, finding 2541. This may mean that some found by prokka are false positives, but some may be real genes not found by the article authors. The number of CRISPR repeats and RNA genes is the same as the article. Many of the CDSs found are hypothetical proteins.
 
+### RNA preprocessing
+
 ### Synteny
 ![ACTsynteny](https://user-images.githubusercontent.com/98014574/168298650-68e80e54-d4c7-482b-a787-f02a2f2bc2bd.PNG)
 > Figure 1: Synteny comparison assembly (above) to reference (belove), generated using Artemis Comparison Tool. Inversions in blue and colinearity in red.
