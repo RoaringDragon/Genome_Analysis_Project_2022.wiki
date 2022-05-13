@@ -11,4 +11,11 @@ The short RNA reads where trimmed using trimmomatic (usadellab.org) with phred33
 The genome as a 200.01 times coverage and the resulting assembly is 2588783 bp long. The assembly consists of 3 contigs, compaired to the 2 found by the article Christel et al. (2018). Quality assesment of the assembly reveals that one of these are considerably longer than the other two, being 2577322 bp long, being the NG75 (length of configs making up 75% of the assembly). The GC content is 53.92, close to the 54.14 of the reference. Only the large contig was align to the reference, with 1.14 mismatches and 14.57 indels per 100 bp.
 ### annotation
 Prokka found
-<ul><li>Gene</lt></ul>
+<ul>
+<li>CDS: 2638</li>
+<li>CRISPR: 1</li>
+<li>gene: 2693</li>
+<li>rRNA: 6</li>
+<li>tRNA: 48</li>
+<li>tmRNA: 1</li>
+</ul>
