@@ -43,7 +43,16 @@ The big blue hourglass shape, in **Figure 1**, may represent the main contig of 
 ![download](https://user-images.githubusercontent.com/98014574/168309979-8df4fb9e-6173-4da2-8081-c38800ce0ece.png)
 > **Figure 5** Per base sequence quality (paired) trimmed reverse reads 29 (continous culture)
 
-In **Figure 2** and **Figure 4** it is clear that the per base sequence quality was much lower in the forward reads as well as at the end of the reads. This pattern was observed in all of the cultures (although here only showing one). The trimmed reads, seen in **Figure 3** and  **Figure 4**, have a clear quality increase, especially at the end of the reads. There is also an improvement in Per tile sequence quality. The trimming doe not alter the Per sequence GC content or the per base sequence content. The adapter content is reduced to zero after trimming. However the trimmed sequences also preform worse in in length distribution, and in the case of the reverse stands also in overrepresented sequences. However since these measurements only preform bad enough to give warnings and over all the quality seem to have improved the trimmed reads where chosen to be sufficiently good to be used.
+![image](https://user-images.githubusercontent.com/98014574/168581804-11712493-e38b-44c5-bbd2-f260447b1aa2.png)
+> **Figure 6** Summary quality unprocesed reads sample 29 (continous culture)
+
+![image](https://user-images.githubusercontent.com/98014574/168581559-d5b99b79-8f83-4a4f-b90b-9e46f40fa4d8.png)
+> **Figure 7** Summary quality (paired) trimmed forward reads sample 29 (continous culture)
+
+![image](https://user-images.githubusercontent.com/98014574/168581900-4fc5fb83-ca17-4f28-b6cd-3559b543e7d0.png)
+> **Figure 8** Per base sequence quality (paired) trimmed reverse reads sample 29 (continous culture)
+
+In **Figure 2** and **Figure 4** it is clear that the per base sequence quality was much lower in the forward reads as well as at the end of the reads. This pattern was observed in all of the cultures (although here only showing one). The trimmed reads, seen in **Figure 3** and  **Figure 4**, have a clear quality increase, especially at the end of the reads. There is also an improvement in Per tile sequence quality, see **Figure 6** and **Figure 7**. The trimming doe not alter the Per sequence GC content or the per base sequence content. The adapter content is reduced to zero after trimming. However the trimmed sequences also preform worse in in length distribution, and in the case of the reverse stands (**Figure 8**) also in overrepresented sequences. However since these measurements only preform bad enough to give warnings and over all the quality seem to have improved the trimmed reads where chosen to be sufficiently good to be used.
 
 ###
 
