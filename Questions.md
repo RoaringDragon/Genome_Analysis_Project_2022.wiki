@@ -99,15 +99,62 @@ It depends on how big the reference database is. With a small database less thre
 is?**
 | sample | % |
 | -- | ----|
-| 29 | 99.20% |
+| 29 | 99.20 |
+| 30 | 99.12 |
+| 31 | 68.89 |
+| 32 | 71.65 |
+| 33 | 99.18 |
 
 **- What potential issues can cause mRNA reads not to map properly to genes in the
 chromosome? Do you expect this to differ between prokaryotic and eukaryotic
 projects?**
-They may have been missed in the annotation, they me post transcriptional changed.
+They may have been missed in the annotation. They me post transcriptional changed.
+Expect much harder in eukaryotes as they have a lot more of post transcriptional changes and alternate splicing.
 
-- What percentage of reads map to genes?
-- How many reads do not map to genes? What does that mean? How does that
-relate to the type of sequencing data you are mapping?
-- What do you interpret from your read coverage differences across the genome?
-- Do you see big differences between replicates?
+**- What percentage of reads map to genes?**
+
+
+**- How many reads do not map to genes? What does that mean? How does that
+relate to the type of sequencing data you are mapping?**
+
+
+**- What do you interpret from your read coverage differences across the genome?**
+
+
+**- Do you see big differences between replicates?**
+No
+
+### Read count
+**- What is the distribution of the counts per gene? Are most genes expressed? How
+many counts would indicate that a gene is expressed?**
+Most of the genes seems to be expressed.
+
+**- In the metagenomics project, the data doesn’t offer enough statistical power for a
+differential expression analysis. Why not? What can you still tell from the data only
+from the read counts?**
+-
+
+### DESEQ2
+**- If your expression results differ from those in the published article, why could it be?**
+From the MA plots it is clear that there are both up and down regulated genes.
+
+**- How do the different samples and replicates cluster together?**
+In the PCA plot the PC1 component seem to be the most important, making up most of the variance. In that axis the continuous culture have low value. In PC2 the mineral culter cluster toward 0 whereas the continuous culture cluster to the extremes.
+
+**- What effect and implications has the p-value selection in the expression results?**
+The p value gives a value of significance for the expression differnce.
+
+**- What is the q-value and how does it differ from the p-value? Which one should you
+use to determine if the result is statistically significant?**
+Q value is measurment of false positives.
+
+**- Do you need a normalization step? What would you normalize against? Does
+DESeq do it?**
+
+
+**- What would you do to increase the statistical power of your expression analysis?**
+More samples (biological replicates) could increase the available information, giving better results (especially for the PCA). Maby the annotation could also be improved by better and more references.
+
+**- In the metagenomics project, the data doesn’t offer enough statistical power for a
+differential expression analysis. Why not? What can you still tell from the data?**
+-
