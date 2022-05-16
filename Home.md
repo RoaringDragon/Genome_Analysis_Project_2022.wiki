@@ -70,6 +70,6 @@ In **Figure 2** and **Figure 4** it is clear that the per base sequence quality 
 ![lfcMAplot_apeglm](https://user-images.githubusercontent.com/98014574/168584119-3e81c108-d500-4330-9d5a-077e0321c657.png)
 > **Figure 13** Ma plot LFC shrinkage using apeglm algorithm (Zhu et al. 2019). Blue is differential expressed. Gray is unsignificantly differentially expressed.
 
-![PCA_plot](https://user-images.githubusercontent.com/98014574/168584645-9ff82466-2fc6-4cae-acd9-43b3d5e5c131.png)
+![image](https://user-images.githubusercontent.com/98014574/168589701-5a2e34ed-40a1-4a12-9c2a-7e4db24ff230.png)
 > **Figure 14** PCA plot differential expression
 
