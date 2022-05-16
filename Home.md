@@ -22,7 +22,7 @@ The genome as a 200.01 times coverage and the resulting assembly is 2588783 bp l
 | tmRNA | 1 |
 > **Table 1** Annotated elements by Prokka  
 
-The article found fewer genes, finding 2541, compaired to the 2693 in **Table 1**. This may mean that some found by prokka are false positives, but some may be real genes not found by the article authors. The number of CRISPR repeats and RNA genes is the same as the article. Many of the CDSs found are hypothetical proteins.
+The article found fewer genes, finding 2541, compaired to the 2693 in **Table 1**. This may mean that some found by prokka are false positives, but some may be real genes not found by the article authors. The number of CRISPR repeats and RNA genes is the same as the article. Many of the CDSs (1367) found are hypothetical proteins.
 
 ### Synteny
 ![ACTsynteny](https://user-images.githubusercontent.com/98014574/168298650-68e80e54-d4c7-482b-a787-f02a2f2bc2bd.PNG)
