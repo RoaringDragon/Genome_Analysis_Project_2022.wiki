@@ -26,19 +26,19 @@ The article found fewer genes, finding 2541, compaired to the 2693 in **Table 1*
 
 ### Synteny
 ![ACTsynteny](https://user-images.githubusercontent.com/98014574/168298650-68e80e54-d4c7-482b-a787-f02a2f2bc2bd.PNG)
-> Figure 1: Synteny comparison assembly (above) to reference (belove), generated using Artemis Comparison Tool. Inversions in blue and colinearity in red.
+> **Figure 1** Synteny comparison assembly (above) to reference (belove), generated using Artemis Comparison Tool. Inversions in blue and colinearity in red.
 
 The big blue hourglass shape, in **Figure 1**, may represent the main contig of the assembly, that seemingly is aligned completly inverted to the refrence. The red lines point betwean sequences that are the same (in the same direction). The syntheses between the assembly and the reference reveals that they are mostly the same (only inverted compaired to each other).
 
 ### RNA preprocessing
 ![download](https://user-images.githubusercontent.com/98014574/168309778-2285def2-2bc0-465b-9536-317adff52aaf.png)
-> Figure 2: Per base sequence quality unprocesed forward reads sample 29 (continous culture)
+> **Figure 2** Per base sequence quality unprocesed forward reads sample 29 (continous culture)
 ![download](https://user-images.githubusercontent.com/98014574/168309907-f8f98979-c9c5-48de-bc08-49d45b0bac9c.png)
-> Figure 3: Per base sequence quality (paired) trimmed forward reads 29 (continous culture)
+> **Figure 3** Per base sequence quality (paired) trimmed forward reads 29 (continous culture)
 ![download](https://user-images.githubusercontent.com/98014574/168309951-30b8ecd2-f11b-4988-8d66-2e979227e7e0.png)
-> Figure 4: Per base sequence quality unprocessed reverse reads 29 (continous culture)
+> **Figure 4** Per base sequence quality unprocessed reverse reads 29 (continous culture)
 ![download](https://user-images.githubusercontent.com/98014574/168309979-8df4fb9e-6173-4da2-8081-c38800ce0ece.png)
-> Figure 5: Per base sequence quality (paired) trimmed reverse reads 29 (continous culture)
+> **Figure 5** Per base sequence quality (paired) trimmed reverse reads 29 (continous culture)
 
 ![image](https://user-images.githubusercontent.com/98014574/168571897-09cf4adc-e5ed-44ac-b7e9-53f3a4efa7d2.png)
 > Figure 6: Per base sequence quality unprocesed forward reads 29 (continous culture)
