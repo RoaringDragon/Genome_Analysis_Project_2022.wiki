@@ -34,8 +34,8 @@ A k-mer is a subsequence of k bases. The benefit of large k-mers is that it's ea
 **- Some assemblers can include a read-correction step before doing the assembly. What is this step doing?**
 Canu corrects long reads in high error regions (Phillippy et al.)
 
-**- How different do different assemblers perform for the same data?**
--
+~~**- How different do different assemblers perform for the same data?**~~
+
 
 **- Can you see any other letter apart from AGTC in your assembly? If so, what are those?** 
 No other characters have been found.
@@ -83,8 +83,7 @@ The annotation can be compared to other sources, sucha as the article. One could
 **- How relevant is the output format that you choose?**
 The output format 6 of Blastn is used by ACT to generate a synteny. It reveals regions that are the same in the assembly compared to the reference. It is beneficial to know that the reference is of the same species (or at least closely related), and in turn that it is a relevant reference. This synteny study could also be used on a different database to find more references to compare the result to.
 
-**- How do the resulting hits vary when you change the minimum e-value?**
--
+~~**- How do the resulting hits vary when you change the minimum e-value?**~~
 
 **- How is the alignment score calculated?**
 Score each aligned character pair and sum.
@@ -125,10 +124,9 @@ No
 many counts would indicate that a gene is expressed?**
 Most of the genes seems to be expressed.
 
-**- In the metagenomics project, the data doesn’t offer enough statistical power for a
+~~**- In the metagenomics project, the data doesn’t offer enough statistical power for a
 differential expression analysis. Why not? What can you still tell from the data only
-from the read counts?**
-_
+from the read counts?**~~
 
 ### DESEQ2
 **- If your expression results differ from those in the published article, why could it be?**
@@ -144,13 +142,11 @@ The p value gives a value of significance for the expression differnce.
 use to determine if the result is statistically significant?**
 Q value is measurment of false positives.
 
-**- Do you need a normalization step? What would you normalize against? Does
-DESeq do it?**
-_
+~~**- Do you need a normalization step? What would you normalize against? Does
+DESeq do it?**~~
 
 **- What would you do to increase the statistical power of your expression analysis?**
 More samples (biological replicates) could increase the available information, giving better results (especially for the PCA). Maby the annotation could also be improved by better and more references.
 
-**- In the metagenomics project, the data doesn’t offer enough statistical power for a
-differential expression analysis. Why not? What can you still tell from the data?**
-_
+~~**- In the metagenomics project, the data doesn’t offer enough statistical power for a
+differential expression analysis. Why not? What can you still tell from the data?**~~
