@@ -52,18 +52,24 @@ The big blue hourglass shape, in **Figure 1**, may represent the main contig of 
 ![image](https://user-images.githubusercontent.com/98014574/168581900-4fc5fb83-ca17-4f28-b6cd-3559b543e7d0.png)
 > **Figure 8** Per base sequence quality (paired) trimmed reverse reads sample 29 (continous culture)
 
+![image](https://user-images.githubusercontent.com/98014574/168587494-1fc40f33-647a-4cae-b6f0-d232bfdba01b.png)
+> **Figure 9**
+
+![image](https://user-images.githubusercontent.com/98014574/168587521-d14b0eb0-64b3-4e68-b36b-2f1435fa330b.png)
+> **Figure 10**
+
 In **Figure 2** and **Figure 4** it is clear that the per base sequence quality was much lower in the forward reads as well as at the end of the reads. This pattern was observed in all of the cultures (although here only showing one). The trimmed reads, seen in **Figure 3** and  **Figure 4**, have a clear quality increase, especially at the end of the reads. There is also an improvement in Per tile sequence quality, see **Figure 6** and **Figure 7**. The trimming doe not alter the Per sequence GC content or the per base sequence content. The adapter content is reduced to zero after trimming. However the trimmed sequences also preform worse in in length distribution, and in the case of the reverse stands (**Figure 8**) also in overrepresented sequences. However since these measurements only preform bad enough to give warnings and over all the quality seem to have improved the trimmed reads where chosen to be sufficiently good to be used.
 
 ### Transcript differential analysis
 ![MAplot](https://user-images.githubusercontent.com/98014574/168585304-5947b3a3-5f91-4ab2-bf10-6e3c2ba3ed87.png)
-> **Figure 9** Ma plot of differential expression. Blue is differential expressed. Gray is unsignificantly differentially expressed.
+> **Figure 11** Ma plot of differential expression. Blue is differential expressed. Gray is unsignificantly differentially expressed.
 
 ![lfcMAplot_apeglm](https://user-images.githubusercontent.com/98014574/168584007-174b1c6f-9516-4f70-89c5-d9c779386de0.png)
-> **Figure 10** Ma plot of differential expression with LFC shrinkage using Norm algorithm.
+> **Figure 12** Ma plot of differential expression with LFC shrinkage using Norm algorithm. Blue is differential expressed. Gray is unsignificantly differentially expressed.
 
 ![lfcMAplot_apeglm](https://user-images.githubusercontent.com/98014574/168584119-3e81c108-d500-4330-9d5a-077e0321c657.png)
-> **Figure 11** Ma plot LFC shrinkage using apeglm algorithm (Zhu et al. 2019).
+> **Figure 13** Ma plot LFC shrinkage using apeglm algorithm (Zhu et al. 2019). Blue is differential expressed. Gray is unsignificantly differentially expressed.
 
 ![PCA_plot](https://user-images.githubusercontent.com/98014574/168584645-9ff82466-2fc6-4cae-acd9-43b3d5e5c131.png)
-> **Figure 12** PCA plot differential expression
+> **Figure 14** PCA plot differential expression
 
