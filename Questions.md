@@ -1,3 +1,4 @@
+### Assembly
 **- What information can you get from the plots and reports given by the assembler (if you get any)?**
 L.Ferriphilum.report:
 - [CORRECTION/READS] reads and bases, coverage, number of sequences of length ranges
@@ -39,6 +40,7 @@ Canu corrects long reads in high error regions (Phillippy et al.)
 **- Can you see any other letter apart from AGTC in your assembly? If so, what are those?** 
 No other characters have been found.
 
+### Quality
 ** What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)**
 N50 and N90 gives the length of shortest contig that is needed to make up 50% and 90% of the genome respectivly with as few contigs as posible. It is like a measurment of a median length of the contig lenghts.
 
@@ -55,6 +57,7 @@ The article authors most likely have more experience than me with the programs a
 **- Is this expected? - Does that mean your assembly is bad? Why?**
 If this project had used the same variables and the same versions of the same programs the result should be the same. However since there might have been updates to the programs and some differences in options may have occured. It doesnt necceraly mean this assembly is bad, but it may be worse (or better) than the papers.
 
+### Annotation
 **- What types of features are detected by the software? Which ones are more reliable a priori? - How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?**
 CDS: 2638
 CRISPR: 1
@@ -69,3 +72,42 @@ Eukaryotes are more difficult to annotate since they contain a lot more non codi
 
 **- How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?**
 1367
+They may be proteins that have yet to be identified. These may be found in a proteomics study.
+
+**- How can you evaluate the quality of the obtained functional annotation?**
+The annotation can be compared to other sources, sucha as the article. One could also for each gene investigate if it exists and if it could be pressent in the genome. If the gene has a transcript this may be evidence of the genes existance. 
+
+**- How comparable are the results obtained from two different structural annotation softwares?**
+-
+
+### Synteny
+**- How relevant is the output format that you choose?**
+The output format 6 of Blastn is used by ACT to generate a synteny. It reveals regions that are the same in the assembly compared to the reference. It is beneficial to know that the reference is of the same species (or at least closely related), and in turn that it is a relevant reference. This synteny study could also be used on a different database to find more references to compare the result to.
+
+**- How do the resulting hits vary when you change the minimum e-value?**
+-
+
+**- How is the alignment score calculated?**
+Score each aligned character pair and sum.
+
+**- How important is the number of threads when you blast against a database, or
+against a particular sequence?**
+It depends on how big the reference database is. With a small database less threads may be necessary.
+
+### Mapping
+**- What percentage of your reads map back to your contigs? Why do you think that
+is?**
+| sample | % |
+| -- | ----|
+| 29 | 99.20% |
+
+**- What potential issues can cause mRNA reads not to map properly to genes in the
+chromosome? Do you expect this to differ between prokaryotic and eukaryotic
+projects?**
+They may have been missed in the annotation, they me post transcriptional changed.
+
+- What percentage of reads map to genes?
+- How many reads do not map to genes? What does that mean? How does that
+relate to the type of sequencing data you are mapping?
+- What do you interpret from your read coverage differences across the genome?
+- Do you see big differences between replicates?
