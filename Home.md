@@ -27,7 +27,7 @@ The article found fewer genes, finding 2541. This may mean that some found by pr
 ![ACTsynteny](https://user-images.githubusercontent.com/98014574/168298650-68e80e54-d4c7-482b-a787-f02a2f2bc2bd.PNG)
 > Figure 1: Synteny comparison assembly (above) to reference (belove), generated using Artemis Comparison Tool. Inversions in blue and colinearity in red.
 
-The big blue hourglass shape may represent the main contig of the assembly, that seemingly is aligned completly inverted to the refrence. The red lines point betwean sequences that are the same (in the same direction). The syntheses between the assembly and the reference reveals that they are mostly the same (only inverted compaired to each other).
+The big blue hourglass shape, in **Figure 1**, may represent the main contig of the assembly, that seemingly is aligned completly inverted to the refrence. The red lines point betwean sequences that are the same (in the same direction). The syntheses between the assembly and the reference reveals that they are mostly the same (only inverted compaired to each other).
 
 ### RNA preprocessing
 ![download](https://user-images.githubusercontent.com/98014574/168309778-2285def2-2bc0-465b-9536-317adff52aaf.png)
@@ -39,4 +39,12 @@ The big blue hourglass shape may represent the main contig of the assembly, that
 ![download](https://user-images.githubusercontent.com/98014574/168309979-8df4fb9e-6173-4da2-8081-c38800ce0ece.png)
 > Figure 5: Per base sequence quality (paired) trimmed reverse reads 29 (continous culture)
 
-The trimmed reads have a clear quality increase, especialy in the right most
+![image](https://user-images.githubusercontent.com/98014574/168571897-09cf4adc-e5ed-44ac-b7e9-53f3a4efa7d2.png)
+> Figure 6: Per base sequence quality unprocesed forward reads 29 (continous culture)
+![image](https://user-images.githubusercontent.com/98014574/168572028-37e496d7-535c-4d8b-84d0-77559e4a1a39.png)
+> Figure 7: Per base sequence quality (paired) trimmed forward reads 29 (continous culture)
+
+
+In **Figure 2** and **Figure 4** it is clear that the per base sequence quality was much lower in the forward reads as well as at the end of the reads. This pattern was observed in all of the cultures (although here only showing one). The trimmed reads, seen in **Figure 3** and  **Figure 4**, have a clear quality increase, especially at the end of the reads. There is also an improvement in Per tile sequence quality, seen in **Figure 6** and **Figure 7**.
+
+
