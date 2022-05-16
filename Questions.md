@@ -77,8 +77,7 @@ They may be proteins that have yet to be identified. These may be found in a pro
 **- How can you evaluate the quality of the obtained functional annotation?**
 The annotation can be compared to other sources, sucha as the article. One could also for each gene investigate if it exists and if it could be pressent in the genome. If the gene has a transcript this may be evidence of the genes existance. 
 
-**- How comparable are the results obtained from two different structural annotation softwares?**
--
+~~**- How comparable are the results obtained from two different structural annotation softwares?**~~
 
 ### Synteny
 **- How relevant is the output format that you choose?**
@@ -113,13 +112,10 @@ Expect much harder in eukaryotes as they have a lot more of post transcriptional
 
 **- What percentage of reads map to genes?**
 
-
 **- How many reads do not map to genes? What does that mean? How does that
 relate to the type of sequencing data you are mapping?**
 
-
 **- What do you interpret from your read coverage differences across the genome?**
-
 
 **- Do you see big differences between replicates?**
 No
@@ -132,7 +128,7 @@ Most of the genes seems to be expressed.
 **- In the metagenomics project, the data doesn’t offer enough statistical power for a
 differential expression analysis. Why not? What can you still tell from the data only
 from the read counts?**
--
+_
 
 ### DESEQ2
 **- If your expression results differ from those in the published article, why could it be?**
@@ -150,11 +146,11 @@ Q value is measurment of false positives.
 
 **- Do you need a normalization step? What would you normalize against? Does
 DESeq do it?**
-
+_
 
 **- What would you do to increase the statistical power of your expression analysis?**
 More samples (biological replicates) could increase the available information, giving better results (especially for the PCA). Maby the annotation could also be improved by better and more references.
 
 **- In the metagenomics project, the data doesn’t offer enough statistical power for a
 differential expression analysis. Why not? What can you still tell from the data?**
--
+_
