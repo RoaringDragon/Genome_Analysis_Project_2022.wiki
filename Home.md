@@ -13,6 +13,7 @@ The genome as a 200.01 times coverage and the resulting assembly is 2588783 bp l
 
 ### annotation
 | Prokka found: |
+| --- | -- |
 | CDS: | 2638 |
 <li>CRISPR: 1</li>
 <li>gene: 2693</li>
