@@ -46,4 +46,26 @@ Longest contig can be a measurment on how well the assembly have been able to al
 Number of ORFs and total size could posibly be compaired to refference if available,  but neither is directly a quality measurment.
 Completeness gives an idea how much of the genome is still gaps. 
 
+**- How does your assembly compare with the reference assembly? What can have caused the differences?**
+The assembly is slightly smaller than the refrence. It consists of 3 contigs, compaired to the 2 of the reffrence. The longest contig is very similar and the GC content is very close. However there are 1.14 % missmatches and 14.57% indels in the assembly compaired to the reference.
 
+**- Why do you think your assembly is better/worse than the public one?**
+The article authors most likely have more experience than me with the programs and may know of options I was unaware of when doing my assembly. The programs may however updated since thay did their study making this projects assembly slightly better. However in the end I whould trust the professionals published data over mine unless I had other sources backing my result up than just one reassembly.
+
+**- Is this expected? - Does that mean your assembly is bad? Why?**
+If this project had used the same variables and the same versions of the same programs the result should be the same. However since there might have been updates to the programs and some differences in options may have occured. It doesnt necceraly mean this assembly is bad, but it may be worse (or better) than the papers.
+
+**- What types of features are detected by the software? Which ones are more reliable a priori? - How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?**
+CDS: 2638
+CRISPR: 1
+gene: 2693
+rRNA: 6
+tRNA: 48
+tmRNA: 1
+tRNA might be most reliable, since it is very conserved.
+
+**- Why is it more difficult to do the functional annotation in eukaryotic genomes?**
+Eukaryotes are more difficult to annotate since they contain a lot more non coding sequences. Genes contain introns that are not translated with the exons. Many genes have alternate splicing. The regulatory sequences are more spread out than in prokaryotes.
+
+**- How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?**
+1367
