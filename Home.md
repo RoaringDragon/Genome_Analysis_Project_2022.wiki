@@ -9,7 +9,7 @@ The short paired end RNA reads where trimmed using trimmomatic (usadellab.org) w
 ## Results
 
 ### Assembly
-The genome starts at 200.01 times coverage at the correction step, but when assembling it has only 24.16 coverage. The resulting assembly is 2588783 bp long, shorter than the 2610531 bp assembly of the refrence. The assembly consists of 3 contigs, compaired to the 2 found by the article Christel et al. (2018). Quality assesment of the assembly reveals that one of these are considerably longer than the other two, being 2577322 bp long, being the NG75 (length of configs making up 75% of the assembly). The GC content is 53.92, close to the 54.14 of the reference. Only the large contig was align to the reference, with 1.14 mismatches and 14.57 indels per 100 bp. In other words the long contig is the most significant, bu tit may contain some missassemblies.
+The resulting assembly is 2588783 bp long, shorter than the 2610531 bp assembly of the refrence. The assembly consists of 3 contigs, compaired to the 2 found by the article Christel et al. (2018). Quality assesment of the assembly reveals that one of these are considerably longer than the other two, being 2577322 bp long, being the NG75 (length of configs making up 75% of the assembly). This contig has 22.21 times coverage. The GC content is 53.92, close to the 54.14 of the reference. Only the large contig was align to the reference, with 1.14 mismatches and 14.57 indels per 100 bp. In other words the long contig is the most significant, bu tit may contain some missassemblies.
 
 ### Annotation
 | Type | found | article |
