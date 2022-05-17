@@ -22,7 +22,7 @@ The resulting assembly is 2588783 bp long, shorter than the 2610531 bp assembly 
 | CRISPR | 1 | 1 |
 > **Table 1** Annotated elements by Prokka compaired to the once found by the article 
 
-The article found fewer genes, finding 2541, compaired to the 2693 in **Table 1**. This may mean that some found by prokka are false positives, but some may be real genes not found by the article authors. The number of CRISPR repeats and RNA genes is the same as the article. Many of the CDSs (1367) found are hypothetical proteins.
+The article found fewer genes , finding 2541, compaired to the 2693 in **Table 1**. This may mean that some found by prokka are false positives. However some may be real genes not found by the article authors. The number of CRISPR repeats and RNA genes are exactly the same as the article. The no protein coding RNA genes are very conserved and may therefore be easier to find by the annotation algorithm. The CRISPR repeat is specifically mentioned by the article as being hard to find using short reads, but is detectable with long reads. Many of the CDSs (1367) found are hypothetical proteins.
 
 ### Synteny
 ![image](https://user-images.githubusercontent.com/98014574/168803162-7751f138-86a3-4f81-aa61-be979bf6e285.png)
