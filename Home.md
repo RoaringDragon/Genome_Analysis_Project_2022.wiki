@@ -28,7 +28,7 @@ The article found fewer genes , finding 2541, compaired to the 2693 in **Table 1
 ![image](https://user-images.githubusercontent.com/98014574/168803162-7751f138-86a3-4f81-aa61-be979bf6e285.png)
 > **Figure 1** Synteny comparison assembly (above) to reference (belove), generated using Artemis Comparison Tool. Inversions in blue and colinearity in red.
 
-The big blue hourglass shape, in **Figure 1**, may represent the main contig of the assembly, that seemingly is aligned completly inverted to the refrence. The red lines point betwean sequences that are the same (in the same direction). The syntheses between the assembly and the reference reveals that they are mostly the same (only inverted compaired to each other).
+The big blue hourglass shape, in **Figure 1**, represents the majority of the main contig of the assembly. It is aligned inverted to the refrence. The red lines point betwean sequences that are the same (in the same direction). The syntheses between the assembly and the reference reveals that they are mostly the same (only inverted compaired to each other).
 
 ### RNA preprocessing
 ![download](https://user-images.githubusercontent.com/98014574/168309778-2285def2-2bc0-465b-9536-317adff52aaf.png)
