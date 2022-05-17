@@ -13,7 +13,7 @@ The genome as a 200.01 times coverage and the resulting assembly is 2588783 bp l
 
 ### Annotation
 | Type | found | article |
-| --- | -- | -- |
+| --- | ---- | ---- |
 | CDS | 2638 | 1846 + 1969 |
 | gene | 2693 | 2541 |
 | rRNA | 6 | 6 |
