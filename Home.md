@@ -25,7 +25,7 @@ The genome starts at 200.01 times coverage at the correction step, but when asse
 The article found fewer genes, finding 2541, compaired to the 2693 in **Table 1**. This may mean that some found by prokka are false positives, but some may be real genes not found by the article authors. The number of CRISPR repeats and RNA genes is the same as the article. Many of the CDSs (1367) found are hypothetical proteins.
 
 ### Synteny
-![ACTsynteny](https://user-images.githubusercontent.com/98014574/168298650-68e80e54-d4c7-482b-a787-f02a2f2bc2bd.PNG)
+![image](https://user-images.githubusercontent.com/98014574/168803162-7751f138-86a3-4f81-aa61-be979bf6e285.png)
 > **Figure 1** Synteny comparison assembly (above) to reference (belove), generated using Artemis Comparison Tool. Inversions in blue and colinearity in red.
 
 The big blue hourglass shape, in **Figure 1**, may represent the main contig of the assembly, that seemingly is aligned completly inverted to the refrence. The red lines point betwean sequences that are the same (in the same direction). The syntheses between the assembly and the reference reveals that they are mostly the same (only inverted compaired to each other).
