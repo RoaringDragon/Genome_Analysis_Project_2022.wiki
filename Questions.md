@@ -1,3 +1,5 @@
+(I have attempted to answer the most of the questions for my own sake. But I have not answered all of them and have not done any extra analysis, so there is no need to look through this for grading.)
+
 ### Assembly
 **- What information can you get from the plots and reports given by the assembler (if you get any)?**
 L.Ferriphilum.report:
