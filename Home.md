@@ -12,14 +12,14 @@ The short paired end RNA reads where trimmed using trimmomatic (usadellab.org) w
 The genome as a 200.01 times coverage and the resulting assembly is 2588783 bp long, slightly shorter than the 2610531 bp assembly of the refrence. The assembly consists of 3 contigs, compaired to the 2 found by the article Christel et al. (2018). Quality assesment of the assembly reveals that one of these are considerably longer than the other two, being 2577322 bp long, being the NG75 (length of configs making up 75% of the assembly). The GC content is 53.92, close to the 54.14 of the reference. Only the large contig was align to the reference, with 1.14 mismatches and 14.57 indels per 100 bp. In other words the long contig is the most significant, bu tit may contain some missassemblies.
 
 ### Annotation
-| Type | found | reference |
+| Type | found | article |
 | --- | -- | -- |
-| CDS | 2638 |  |
-| CRISPR | 1 |  |
-| gene | 2693 |  |
-| rRNA | 6 |  |
-| tRNA | 48 |  |
-| tmRNA | 1 |  |
+| CDS | 2638 | 1846 + 1969 |
+| gene | 2693 | 2541 |
+| rRNA | 6 | 6 |
+| tRNA | 48 | 48 |
+| tmRNA | 1 | 1 |
+| CRISPR | 1 | 1 |
 > **Table 1** Annotated elements by Prokka  
 
 The article found fewer genes, finding 2541, compaired to the 2693 in **Table 1**. This may mean that some found by prokka are false positives, but some may be real genes not found by the article authors. The number of CRISPR repeats and RNA genes is the same as the article. Many of the CDSs (1367) found are hypothetical proteins.
