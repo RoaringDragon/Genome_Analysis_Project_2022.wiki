@@ -20,7 +20,7 @@ The genome as a 200.01 times coverage and the resulting assembly is 2588783 bp l
 | tRNA | 48 | 48 |
 | tmRNA | 1 | 1 |
 | CRISPR | 1 | 1 |
-> **Table 1** Annotated elements by Prokka  
+> **Table 1** Annotated elements by Prokka compaired to the once found by the article 
 
 The article found fewer genes, finding 2541, compaired to the 2693 in **Table 1**. This may mean that some found by prokka are false positives, but some may be real genes not found by the article authors. The number of CRISPR repeats and RNA genes is the same as the article. Many of the CDSs (1367) found are hypothetical proteins.
 
