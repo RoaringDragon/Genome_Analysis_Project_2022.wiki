@@ -79,4 +79,5 @@ The PCA plot shows the result of a principal component analysis. The values in c
 
 ## Conclution
 The genome assembly is seemingly decent. Although the coverage is relatively low compared to the reference it does not deviate drastically. The result of the annotation found more genes than the article, but whether or not these are false positives or real genes not found by the article needs further investigation. Fever CDSs where found. This may possibly mean that some of the earlier hypothetical proteins (that is part of this category) could have been proven and therefore no longer being hypothetical. But this can also be because of errors in the assembly or the annotation leading to the CDSs not being found.
+
 It is clear that several of the transcripts are differently expressed in mineral culture compared to the continuous. There are several transcripts that are either higher expression or lower expression. In the PCA the CP1 component seems to be the most important component. The mineral culture seem to have a much higher value, possibly meaning that this component carries information about the transcripts that have higher expression in mineral culture.
